@@ -1,0 +1,105 @@
+# Semantic Curvature Theory of Language
+
+## Overview
+
+Semantic Curvature Theory models language as a curved semantic manifold rather than a collection of words in a vector space.
+
+In this framework, meaning is not stored in individual words. Instead, meaning emerges from the geometry of a semantic space shaped by context, intent, emotion, social forces, and culture.
+
+The core hypothesis is:
+
+> Meaning is geometry. Intent, emotion, and social force act as semantic mass that bends that geometry.
+
+## Key Concepts
+
+### Semantic Manifold
+
+Language exists on a semantic manifold where each point represents a complete semantic state, including:
+
+* Words
+* Context
+* Intent
+* Social setting
+* Temporal setting
+
+The distance between meanings is measured by semantic effort rather than simple word similarity.
+
+### Semantic Curvature
+
+Curvature represents ambiguity and interpretive complexity.
+
+Examples:
+
+* Low curvature → literal language
+* Moderate curvature → everyday conversation
+* High negative curvature → metaphor, irony, poetry
+* High positive curvature → rigid or highly constrained interpretations
+
+Small contextual changes in highly curved regions can produce dramatically different meanings.
+
+### Semantic Mass
+
+A hidden semantic mass field generates the geometry of language.
+
+Sources of semantic mass include:
+
+* Intent
+* Emotion
+* Social hierarchy
+* Cultural reinforcement
+* Predictive constraints
+
+Just as mass bends spacetime in physics, semantic mass bends interpretation space.
+
+### Semantic Geodesics
+
+Understanding language becomes a path-finding problem.
+
+Interpretation follows optimal semantic paths (geodesics) through the manifold, minimizing interpretive cost while navigating ambiguity and context.
+
+## AI Implications
+
+Current Large Language Models primarily learn:
+
+* Semantic geometry
+* Statistical relationships
+* Local semantic structure
+
+However, they do not explicitly model the underlying semantic mass that generates language.
+
+This may explain why hallucinations persist even as models scale.
+
+### Hallucination Hypothesis
+
+Hallucinations occur because language contains insufficient information to uniquely recover the hidden semantic mass field.
+
+Multiple underlying intentions, emotions, or causal states can generate similar text.
+
+As a result:
+
+* Larger models can learn better geometry.
+* Larger models cannot always recover missing causal information.
+* Some hallucinations may arise from fundamental ambiguity rather than insufficient scale.
+
+## Human-AI Communication
+
+A future AI system based on Semantic Curvature Theory could expose:
+
+* Interpretive assumptions
+* Sources of ambiguity
+* Alternative interpretations
+* Confidence regions in semantic space
+
+This would allow humans to better understand not only what an AI concludes, but why it reached that conclusion.
+
+## Central Thesis
+
+Language can be modeled as a curved semantic manifold:
+
+* Geometry represents observable meaning relationships.
+* Curvature represents ambiguity and semantic instability.
+* Semantic mass represents intent, emotion, agency, and social forces.
+
+Current language models primarily learn the geometry of meaning.
+
+A fully grounded cognitive system would additionally model the hidden semantic mass field that generates that geometry.
